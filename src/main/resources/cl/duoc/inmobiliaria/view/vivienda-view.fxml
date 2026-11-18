@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" fx:controller="cl.duoc.inmobiliaria.controller.ViviendaController" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+   <center>
+      <Pane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="labelRegistro" layoutX="25.0" layoutY="14.0" prefHeight="17.0" prefWidth="127.0" text="Registro de viviendas" />
+            <Label fx:id="labelTipo" layoutX="25.0" layoutY="48.0" text="Tipo" />
+            <ComboBox fx:id="comboBoxTipo" layoutX="89.0" layoutY="44.0" prefHeight="25.0" prefWidth="117.0" />
+            <Label fx:id="labelCodigo" layoutX="25.0" layoutY="79.0" text="Código" />
+            <TextField fx:id="textFieldCodigo" layoutX="90.0" layoutY="76.0" prefHeight="9.0" prefWidth="149.0" />
+            <Label fx:id="labelSuperficie" layoutX="25.0" layoutY="112.0" text="Superficie" />
+            <TextField fx:id="textFieldSuperficie" layoutX="90.0" layoutY="108.0" prefHeight="25.0" prefWidth="69.0" />
+            <Label fx:id="labelHabitaciones" layoutX="15.0" layoutY="143.0" text="Habitaciones" />
+            <TextField fx:id="textFieldHabitaciones" layoutX="90.0" layoutY="139.0" prefHeight="25.0" prefWidth="68.0" />
+            <Label fx:id="labelDepartamento" layoutX="25.0" layoutY="191.0" text="DEPARTAMENTO" />
+            <Label layoutX="25.0" layoutY="217.0" />
+            <Label fx:id="labelCasa" layoutX="25.0" layoutY="289.0" text="CASA" />
+            <Label fx:id="labelAdministrador" layoutX="331.0" layoutY="76.0" text="ADMINISTRADOR" />
+            <TableView fx:id="tableViewMostrarVivienda" layoutX="172.0" layoutY="110.0" prefHeight="141.0" prefWidth="424.0">
+              <columns>
+                <TableColumn fx:id="tableColumnTipo" prefWidth="49.0" text="TIPO" />
+                <TableColumn fx:id="tableViewCodigo" prefWidth="58.0" text="CÓDIGO" />
+                  <TableColumn fx:id="tableViewSuperficie" prefWidth="77.0" text="SUPERFICIE" />
+                  <TableColumn fx:id="tableViewHabitaciones" prefWidth="97.0" text="HABITACIONES" />
+                  <TableColumn fx:id="tableViewCostoArriendo" prefWidth="142.0" text="COSTO ARRRIENDO" />
+              </columns>
+            </TableView>
+            <Button fx:id="buttonRegistrar" onAction="#registrarVivienda" layoutX="267.0" layoutY="335.0" mnemonicParsing="false" text="REGISTRAR" />
+            <Button fx:id="buttonEliminar" onAction="#eliminarVivienda" layoutX="352.0" layoutY="335.0" mnemonicParsing="false" text="ELIMINAR" />
+            <TextField fx:id="textFieldPiso" layoutX="61.0" layoutY="214.0" prefHeight="25.0" prefWidth="70.0" />
+            <CheckBox fx:id="checkBoxGasto" layoutX="21.0" layoutY="242.0" mnemonicParsing="false" text="GASTO COMUN AL DIA" />
+            <CheckBox fx:id="checkBoxEstacionamiento" layoutX="21.0" layoutY="265.0" mnemonicParsing="false" text="ESTACIONAMIENTO ASIGNADO" />
+            <CheckBox fx:id="checkBoxPatio" layoutX="24.0" layoutY="310.0" mnemonicParsing="false" text="TIENE PATIO" />
+            <Label fx:id="labelAlerta" layoutX="25.0" layoutY="360.0" text="-" />
+            <Label layoutX="25.0" layoutY="310.0" />
+            <Label fx:id="labelPiso" layoutX="23.0" layoutY="217.0" text="PISO" />
+         </children>
+      </Pane>
+   </center>
+</BorderPane>
